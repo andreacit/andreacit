@@ -1,17 +1,16 @@
-# Portafolio de Andrea Citlalli
+# Mi portafolio personal
 
-Portafolio personal desarrollado con SvelteKit para presentar mis proyectos de software y ciberseguridad. Está disponible en español e inglés y se adapta a escritorio y móvil.
+Soy Andrea Citlalli, estudiante de Ingeniería Informática. En este sitio comparto proyectos que reflejan mi interés por el desarrollo de software y la ciberseguridad, junto con lo que aprendí al realizarlos.
 
-## Proyectos destacados
+## Qué encontrarás
 
-- **Evaluación de seguridad de UnrealIRCd:** caso académico realizado en un laboratorio virtualizado autorizado. Presenta el reconocimiento, la identificación de CVE-2010-2075, la validación controlada del impacto y las medidas de mitigación propuestas.
-- **LabCode:** plataforma educativa que desarrollé individualmente. Integra una aplicación web, una API REST, PostgreSQL y un agente de terminal que guía el aprendizaje de programación mediante preguntas. El portafolio muestra capturas de la web y del agente.
+- **Un caso de seguridad:** el proceso y los resultados de una evaluación de UnrealIRCd realizada en un laboratorio académico autorizado, desde el hallazgo hasta las recomendaciones de mitigación.
+- **LabCode:** una plataforma educativa que desarrollé individualmente para apoyar el aprendizaje de programación. Muestro su objetivo, sus funciones y capturas de la plataforma web y del agente de terminal.
+- **Sobre mí:** una breve presentación, mis insignias digitales y formas de contacto.
 
-## Tecnologías
+El sitio se puede consultar en español o inglés y se adapta a pantallas de escritorio y móvil.
 
-SvelteKit, Svelte, TypeScript, Vite y CSS. Los textos de ambos idiomas están en `src/routes/content.ts` y las imágenes en `static/`.
-
-## Desarrollo local
+## Verlo localmente
 
 Requiere Node.js y npm.
 
